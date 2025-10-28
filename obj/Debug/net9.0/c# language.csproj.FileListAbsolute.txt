@@ -1,0 +1,14 @@
+C:\Users\outhman\Desktop\c# language\bin\Debug\net9.0\c# language.exe
+C:\Users\outhman\Desktop\c# language\bin\Debug\net9.0\c# language.deps.json
+C:\Users\outhman\Desktop\c# language\bin\Debug\net9.0\c# language.runtimeconfig.json
+C:\Users\outhman\Desktop\c# language\bin\Debug\net9.0\c# language.dll
+C:\Users\outhman\Desktop\c# language\bin\Debug\net9.0\c# language.pdb
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\c# language.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\c# language.AssemblyInfoInputs.cache
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\c# language.AssemblyInfo.cs
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\c# language.csproj.CoreCompileInputs.cache
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\c# language.dll
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\refint\c# language.dll
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\c# language.pdb
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\c# language.genruntimeconfig.cache
+C:\Users\outhman\Desktop\c# language\obj\Debug\net9.0\ref\c# language.dll
